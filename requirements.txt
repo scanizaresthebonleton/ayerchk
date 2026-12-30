@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+requests
+faker
+user_agent
+requests-toolbelt
+chardet
